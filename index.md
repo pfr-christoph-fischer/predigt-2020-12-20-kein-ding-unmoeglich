@@ -10,7 +10,7 @@ summary: "Enttäuschte Hoffnungen. Abgesagte Pläne. Bittere Traurigkeit. Jedes 
 source: pfarrplaner
 source_id: "17@www.pfarrplaner.de"
 cover_alt: "Titelbild zur Predigt \"Kein Ding unmöglich\"."
-audio: audio.mp3
+audio: kein-ding-unmoeglich.mp3
 audio_duration: "18:05"
 legacy_id: 17
 events:
